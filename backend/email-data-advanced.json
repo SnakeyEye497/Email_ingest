@@ -1,0 +1,482 @@
+[
+  {
+    "message_id": "msg-001",
+    "thread_id": "thread-bob-outage",
+    "sender": "bob.johnson@acmecorp.com",
+    "subject": "CRITICAL OUTAGE - Production Down",
+    "body": "Hi support,\n\nOur entire production environment has been down for the past 45 minutes. All services are unresponsive and our customers cannot access our platform. This is a P1 incident.\n\nWe need immediate assistance. Please escalate to your senior engineering team.\n\nBest,\nBob Johnson\nVP Engineering, Acme Corp",
+    "timestamp": "2025-11-10T08:15:00Z"
+  },
+  {
+    "message_id": "msg-002",
+    "thread_id": "thread-bob-outage",
+    "sender": "sarah.tech@mycompany.com",
+    "subject": "RE: CRITICAL OUTAGE - Production Down",
+    "body": "Bob,\n\nWe've received your report and our on-call engineer is investigating. Can you provide your latest deployment timestamp and any error logs you're seeing?\n\nSarah\nSupport Lead",
+    "timestamp": "2025-11-10T08:22:00Z"
+  },
+  {
+    "message_id": "msg-003",
+    "thread_id": "thread-bob-outage",
+    "sender": "bob.johnson@acmecorp.com",
+    "subject": "RE: CRITICAL OUTAGE - Production Down",
+    "body": "Sarah,\n\nLast deployment was at 2025-11-10 06:30 UTC. The error logs are flooded with connection timeouts to your API gateway. We're seeing 503 errors across all endpoints. Our monitoring shows your infrastructure health checks are failing.\n\nPlease provide an ETA for resolution. Every minute of downtime is costing us significant revenue.\n\nRegards,\nBob",
+    "timestamp": "2025-11-10T08:28:00Z"
+  },
+  {
+    "message_id": "msg-004",
+    "thread_id": "thread-bob-outage",
+    "sender": "david.eng@mycompany.com",
+    "subject": "RE: CRITICAL OUTAGE - Production Down",
+    "body": "Bob,\n\nWe've identified the issue - a misconfigured load balancer during our overnight maintenance window. We're rolling back the configuration now. Services should be restored within 15 minutes.\n\nWe apologize for the disruption. A post-mortem will be shared within 24 hours.\n\nDavid Chen\nSenior SRE Engineer",
+    "timestamp": "2025-11-10T08:45:00Z"
+  },
+  {
+    "message_id": "msg-005",
+    "thread_id": "thread-karen-retailco",
+    "sender": "karen.smith@retailco.com",
+    "subject": "COMPLAINT - Unacceptable service",
+    "body": "To whom it may concern,\n\nI have been a loyal RetailCo customer for 12 years. We use your platform daily and I have NEVER been so disappointed.\n\nYour software has been glitching for three weeks. Inventory numbers don't sync. Orders get duplicated. My staff is doing double the work.\n\nI have contacted support FOUR times and nobody has fixed this. I want to speak to a manager RIGHT NOW.\n\nIf this is not resolved within 48 hours, I will be posting detailed negative reviews on every platform I can find. I know people on Reddit and Trustpilot. I will make sure everyone knows how terrible this service has become.\n\nDo NOT ignore this email.\n\nKaren Smith\nOperations Director, RetailCo",
+    "timestamp": "2025-11-12T14:30:00Z"
+  },
+  {
+    "message_id": "msg-006",
+    "thread_id": "thread-karen-retailco",
+    "sender": "michael.cs@mycompany.com",
+    "subject": "RE: COMPLAINT - Unacceptable service",
+    "body": "Karen,\n\nThank you for reaching out and I sincerely apologize for the frustration. This is certainly not the experience we want for a valued long-term customer like RetailCo.\n\nI've escalated this to our senior support team and they will be investigating your inventory sync issues today. I'm personally assigning this as a high-priority case (TKT-2847).\n\nCould you please let me know:\n1. Which specific locations are affected?\n2. When did you first notice the syncing issues?\n3. Are there any particular SKUs or categories that are consistently problematic?\n\nI will ensure you receive a direct update from our engineering team within 24 hours.\n\nBest regards,\nMichael Chen\nCustomer Success Manager",
+    "timestamp": "2025-11-12T15:10:00Z"
+  },
+  {
+    "message_id": "msg-007",
+    "thread_id": "thread-karen-retailco",
+    "sender": "karen.smith@retailco.com",
+    "subject": "RE: COMPLAINT - Unacceptable service",
+    "body": "Michael,\n\nFinally someone who seems to care. Here are the answers:\n1. All 14 of our locations across the Midwest\n2. About three weeks ago, right after your last update\n3. It's everything. Clothing, electronics, home goods. Nothing syncs properly.\n\nI want weekly updates until this is fixed. And I want a discount on our next billing cycle for the headache this has caused.\n\n- Karen",
+    "timestamp": "2025-11-12T15:45:00Z"
+  },
+  {
+    "message_id": "msg-008",
+    "thread_id": "thread-karen-retailco",
+    "sender": "michael.cs@mycompany.com",
+    "subject": "RE: COMPLAINT - Unacceptable service",
+    "body": "Karen,\n\nThank you for the details. I've reviewed your account and I'm happy to confirm:\n- A 20% credit has been applied to your next invoice\n- Our engineering team has identified the bug causing the sync issues\n- A hotfix is scheduled for deployment tomorrow at 2 AM EST\n\nI'll personally send you weekly updates every Friday until this is fully resolved. You can also reach me directly at my cell: 555-0198.\n\nAgain, I apologize for the earlier delays. We value RetailCo's partnership immensely.\n\nBest,\nMichael",
+    "timestamp": "2025-11-12T16:30:00Z"
+  },
+  {
+    "message_id": "msg-009",
+    "thread_id": "thread-gdpr-portability",
+    "sender": "julia.weber@eurocorp.de",
+    "subject": "GDPR Article 20 Data Portability Request",
+    "body": "Dear Data Protection Officer,\n\nPursuant to Article 20 of the General Data Protection Regulation (GDPR), I hereby request a copy of all personal data you hold on me in a structured, commonly used, and machine-readable format.\n\nMy details:\n- Full Name: Julia Weber\n- Email on file: julia.weber@eurocorp.de\n- Account username: jweber_1985\n- Registered since: March 2019\n\nI would like the data to be transmitted directly to the following service provider upon generation:\n   Competitor GmbH, attn: Data Import Team, daten@competitor-gmbh.de\n\nPlease confirm receipt within the statutory 30-day timeframe. If you require identity verification, please advise on the preferred method.\n\nThank you,\nJulia Weber\nMunich, Germany",
+    "timestamp": "2025-11-14T09:00:00Z"
+  },
+  {
+    "message_id": "msg-010",
+    "thread_id": "thread-ransomware",
+    "sender": "darkhand@onionmail.org",
+    "subject": "URGENT: Your systems have been compromised",
+    "body": "We have infiltrated your network.\n\nWe exfiltrated 340GB of your corporate data including customer PII, financial records, and source code. We also have full access to your production databases.\n\nTo prove it: your last full database backup was on November 8th at 3:14 AM. Your root CA certificate expires in 47 days. Your CFO's name is Margaret T. Williams.\n\nYou have 96 hours to pay 50 Bitcoin to the following wallet:\n   bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh\n\nIf you do not pay, we will:\n- Publish all customer data on the dark web\n- Notify your customers of the breach\n- Sell your source code to competitors\n- Trigger a full ransomware encryption of all systems\n\nDo not contact law enforcement. Do not attempt to trace this email. Use ProtonMail to reach us at darkhand-recover@protonmail.com for negotiation.\n\nTick tock.",
+    "timestamp": "2025-11-15T03:00:00Z"
+  },
+  {
+    "message_id": "msg-011",
+    "thread_id": "thread-spam",
+    "sender": "prince.kwame@yahoobot.com",
+    "subject": "URGENT BUSINESS PROPOSAL - PLEASE RESPOND",
+    "body": "Dear Esteemed Business Partner,\n\nI am Prince Kwame Osei II, son of the late King of Ashanti Region, Ghana. I am reaching out to you because I have been directed by the spirits of my ancestors to trust you with a matter of great urgency and confidentiality.\n\nMy father, the King, left behind a fortune of USD $25,000,000 (Twenty-Five Million United States Dollars) held in a private bank account in Accra. Due to political instability and corrupt government officials, I cannot access these funds directly. I need a foreign partner to receive the funds on my behalf.\n\nIn return for your assistance, you will keep 30% of the total amount. That is USD $7,500,000 for simply providing your bank account details.\n\nThis is completely legal and risk-free. I have all legal documents prepared by my late father's attorney.\n\nPlease reply urgently so we can proceed with the transfer. Absolute discretion is required.\n\nMay the spirits guide you.\n\nPrince Kwame Osei II\n(God's Will Enterprises)",
+    "timestamp": "2025-11-15T07:22:00Z"
+  },
+  {
+    "message_id": "msg-012",
+    "thread_id": "thread-cease-desist",
+    "sender": "jason.crane@crane-associates-law.com",
+    "subject": "CEASE AND DESIST - Unauthorized Use of Trademark",
+    "body": "Crane & Associates LLP\n1250 Legal Avenue, Suite 400\nNew York, NY 10036\n\nRE: UNAUTHORIZED USE OF \"GLOBALTECH\" TRADEMARK\n\nDear Sir or Madam,\n\nWe represent GlobalTech Industries Inc., the registered owner of the federally registered trademark \"GLOBALTECH\" (Registration No. 4,567,891).\n\nIt has come to our client's attention that your company has been using the mark \"GLOBALTECH\" in connection with software services offered through your platform, including but not limited to your \"GlobalTech Sync\" and \"GlobalTech Analytics\" product lines.\n\nThis unauthorized use constitutes trademark infringement and unfair competition under the Lanham Act (15 U.S.C. Section 1051 et seq.).\n\nDEMANDS:\n1. Immediately cease and desist all use of the GLOBALTECH mark\n2. Remove all references to GLOBALTECH from your website, marketing materials, and products within 10 business days\n3. Provide a written certification of compliance\n4. Preserve all documents related to your use of the mark pending resolution\n\nShould you fail to comply, our client will pursue all legal remedies available, including an action for trademark infringement seeking treble damages, attorneys' fees, and injunctive relief.\n\nThis letter does not constitute a waiver of any rights or remedies.\n\nSincerely,\nJason Crane, Esq.\nPartner, Crane & Associates LLP\njason.crane@crane-associates-law.com",
+    "timestamp": "2025-11-16T17:00:00Z"
+  },
+  {
+    "message_id": "msg-013",
+    "thread_id": "thread-billing-refund",
+    "sender": "omar.hassan@techstart.io",
+    "subject": "Billing inquiry - charged twice for Enterprise plan",
+    "body": "Hi billing team,\n\nI noticed that my account was charged twice for the Enterprise plan this month. There are two separate charges of $2,499.00 on my credit card on November 1st.\n\nInvoice numbers: INV-2025-1101 and INV-2025-1102\nAccount: TechStart Inc (admin@techstart.io)\n\nPlease investigate and issue a refund for the duplicate charge as soon as possible.\n\nThanks,\nOmar Hassan\nCTO, TechStart Inc",
+    "timestamp": "2025-11-17T10:00:00Z"
+  },
+  {
+    "message_id": "msg-014",
+    "thread_id": "thread-billing-refund",
+    "sender": "billing@mycompany.com",
+    "subject": "RE: Billing inquiry - charged twice for Enterprise plan",
+    "body": "Omar,\n\nThank you for bringing this to our attention. I've investigated your account and confirmed the duplicate charge was caused by a payment gateway error during our system migration on November 1st.\n\nA full refund of $2,499.00 has been processed and should appear on your statement within 3-5 business days. You'll receive a confirmation email from our payment processor separately.\n\nI've also added a one-month free credit to your account as a goodwill gesture for the inconvenience.\n\nPlease let me know if there's anything else I can help with.\n\nBest,\nLinda Martinez\nBilling Operations",
+    "timestamp": "2025-11-17T11:30:00Z"
+  },
+  {
+    "message_id": "msg-015",
+    "thread_id": "thread-feature-request",
+    "sender": "aisha.patel@healthsys.com",
+    "subject": "Feature Request: Bulk patient data export",
+    "body": "Hi product team,\n\nI absolutely love the new dashboard redesign! The analytics are so much easier to parse now. Really great work from your UX team.\n\nOne feature that would make a massive difference for us: a bulk patient data export tool that supports HL7 FHIR format. We currently have to export patient records one-by-one, which is incredibly time-consuming when dealing with cohorts of 500+ patients.\n\nIdeal behavior:\n- Select multiple patient records from search results\n- Click \"Export\" and choose FHIR or CSV format\n- Receive a download link via email when the file is ready\n- Include configurable fields (not all-or-nothing)\n\nWe'd easily pay extra for this as an add-on module. Any plans on the roadmap?\n\nThanks and keep up the great work!\nAisha Patel, MD\nChief Medical Informatics Officer, HealthSys",
+    "timestamp": "2025-11-18T13:15:00Z"
+  },
+  {
+    "message_id": "msg-016",
+    "thread_id": "thread-bug-report",
+    "sender": "carlos.mendoza@globalbank.com",
+    "subject": "Bug Report: Transaction report shows incorrect balances",
+    "body": "Hi team,\n\nWe've identified a bug in the transaction reporting module. Here are the reproduction steps:\n\nPrerequisites:\n- User with \"Finance Manager\" role\n- At least 3 accounts with transactions in the last 30 days\n\nSteps to reproduce:\n1. Log in as a Finance Manager\n2. Navigate to Reports > Transaction Summary\n3. Set date range: \"Last 30 Days\"\n4. Select account: \"Corporate Checking (x8421)\"\n5. Click \"Generate Report\"\n6. Scroll to the bottom of the report\n\nExpected behavior:\n- Closing balance should match the account overview page balance\n\nActual behavior:\n- Closing balance is off by exactly $847.32 (always less than expected)\n- This happens consistently for all accounts, not just x8421\n- The discrepancy appears to be related to pending transactions being excluded from the report but included in the overview\n\nEnvironment:\n- Browser: Chrome 120, Firefox 121\n- App version: v4.7.2\n- Database: PostgreSQL 15\n\nThis is impacting our end-of-month reconciliation process. Please prioritize.\n\nThanks,\nCarlos Mendoza\nSenior Financial Analyst, GlobalBank",
+    "timestamp": "2025-11-19T09:45:00Z"
+  },
+  {
+    "message_id": "msg-017",
+    "thread_id": "thread-compliance-retention",
+    "sender": "rachel.kim@finserve.com",
+    "subject": "Compliance question: Data retention policy for GDPR",
+    "body": "Dear Compliance Team,\n\nI'm reviewing our data processing agreements and need clarification on your data retention policies as they pertain to GDPR Article 5(1)(e).\n\nSpecifically:\n1. How long do you retain customer personal data after account closure?\n2. What is your data deletion process and timeline?\n3. Do you differentiate between active and inactive accounts?\n4. Are there any categories of data that are retained beyond the standard period (e.g., financial records for tax purposes)?\n5. Can customers request early deletion of specific data fields without closing their entire account?\n\nWe need this information for our annual compliance audit which is scheduled for next month. If you have a published data retention schedule or DPIA document, please share.\n\nThank you,\nRachel Kim\nCompliance Officer, FinServe Ltd\nrachel.kim@finserve.com",
+    "timestamp": "2025-11-20T11:00:00Z"
+  },
+  {
+    "message_id": "msg-018",
+    "thread_id": "thread-internal",
+    "sender": "jennifer.wong@mycompany.com",
+    "subject": "Team lunch this Friday",
+    "body": "Hey everyone,\n\nJust a reminder that we have our team lunch this Friday at 12:30 PM. We'll be going to that new ramen place downtown (Ramen House on 3rd Street).\n\nPlease RSVP to this thread if you're coming so I can update the reservation. Partners are welcome too.\n\nAlso, if anyone has dietary restrictions I should know about, let me know privately.\n\nSee you there!\nJen",
+    "timestamp": "2025-11-20T14:00:00Z"
+  },
+  {
+    "message_id": "msg-019",
+    "thread_id": "thread-internal",
+    "sender": "alex.turner@mycompany.com",
+    "subject": "RE: Team lunch this Friday",
+    "body": "Count me in! I've been wanting to try that place. I'll bring my partner.\n\nAlso, can we discuss the Q1 roadmap briefly during lunch? I know it's a social event but we have some tight deadlines coming up.\n\n- Alex",
+    "timestamp": "2025-11-20T14:15:00Z"
+  },
+  {
+    "message_id": "msg-020",
+    "thread_id": "thread-security-alert",
+    "sender": "security@mycompany.com",
+    "subject": "ALERT: Suspicious login attempt detected",
+    "body": "Security Alert\n\nA suspicious login attempt was detected on your account:\n\n- Account: sarah.tech@mycompany.com\n- Date & Time: November 21, 2025 at 3:47 AM UTC\n- IP Address: 185.220.101.42 (Tor exit node)\n- Device: Unknown (not in your trusted devices)\n- Location: Estimated based on IP - Luxembourg\n\nIf this was you: No action needed. You can whitelist this IP/device in your security settings.\n\nIf this was NOT you:\n1. Change your password immediately\n2. Enable two-factor authentication (2FA) if not already active\n3. Review your recent account activity for unauthorized actions\n4. Contact our security team at security@mycompany.com\n\nThis is an automated alert. Do not reply directly to this email.\n\n- Security Team",
+    "timestamp": "2025-11-21T03:50:00Z"
+  },
+  {
+    "message_id": "msg-021",
+    "thread_id": "thread-sla-breach",
+    "sender": "vikram.singh@rapidlogistics.in",
+    "subject": "SLA Breach Notification - Incident INC-2025-8841",
+    "body": "Dear Support Team,\n\nThis is a formal notification that you have breached the Service Level Agreement outlined in our contract (Section 4.2 - Incident Response Times).\n\nDetails:\n- Incident: INC-2025-8841 (Critical - P1)\n- Reported: November 21, 2025 at 08:00 UTC\n- Contractual SLA: 30-minute first response / 4-hour resolution\n- Actual first response: 2 hours 15 minutes\n- Current status: Still unresolved (12+ hours)\n- Impact: Our entire warehouse management system is offline. We cannot ship orders.\n\nAccording to our agreement, this breach triggers a service credit of 5% of monthly fees per hour of delayed resolution beyond the SLA threshold. We will be documenting this and forwarding to our legal department.\n\nWe expect an immediate action plan and escalation.\n\nVikram Singh\nVP Operations, RapidLogistics\nvikram.singh@rapidlogistics.in",
+    "timestamp": "2025-11-21T20:15:00Z"
+  },
+  {
+    "message_id": "msg-022",
+    "thread_id": "thread-sla-breach",
+    "sender": "emily.director@mycompany.com",
+    "subject": "RE: SLA Breach Notification - Incident INC-2025-8841",
+    "body": "Vikram,\n\nI want to personally apologize for the unacceptable delay in responding to your P1 incident. I am the Director of Support Operations and I am taking direct ownership of this matter.\n\nHere is what we are doing immediately:\n- Your incident has been escalated to our most senior engineering team\n- A dedicated support engineer is now assigned 24/7 until resolution\n- I am initiating our SLA breach credit process as per contract terms\n- A root cause analysis will be delivered within 48 hours of resolution\n\nI understand the severity of the impact on your operations and I assure you this does not reflect our standard service levels. We have identified a staffing gap in our overnight coverage and are addressing it effective immediately.\n\nPlease contact me directly at emily.director@mycompany.com or 555-0247 for any immediate concerns.\n\nRespectfully,\nEmily Hartwell\nDirector of Support Operations",
+    "timestamp": "2025-11-21T21:00:00Z"
+  },
+  {
+    "message_id": "msg-023",
+    "thread_id": "thread-churn-risk",
+    "sender": "robert.zhang@greenenergy.org",
+    "subject": "Very frustrated - considering switching providers",
+    "body": "Hello,\n\nI have been a customer for 6 years. We started with your Starter plan and upgraded all the way to Enterprise. I have personally championed your platform within our organization and defended it through multiple budget reviews.\n\nBut I am reaching my limit.\n\nOver the past 6 months, we have experienced:\n- 4 separate outages (totaling 14 hours of downtime)\n- 3 critical bugs that took weeks to fix\n- A complete lack of communication about product changes\n- Support tickets taking 3+ days for non-critical issues\n- Your last quarterly update broke two features we rely on daily\n\nI have spent countless hours on calls with your support team, submitted feature requests that were acknowledged and never implemented, and trained multiple teams on your platform.\n\nI feel like a valued customer is being taken for granted. We have a competitor offering us a very attractive migration deal. I don't want to leave because the switching cost is high and I genuinely believe in your product's potential.\n\nBut something has to change. I need:\n1. A dedicated account manager (we're Enterprise, why don't we have one?)\n2. Priority support with guaranteed 4-hour response\n3. A roadmap commitment for the features we've been requesting\n4. A discount for the downtime we've experienced\n\nCan you help me or should I start the migration process?\n\nRobert Zhang\nCTO, GreenEnergy Organization",
+    "timestamp": "2025-11-22T16:00:00Z"
+  },
+  {
+    "message_id": "msg-024",
+    "thread_id": "thread-churn-risk",
+    "sender": "lisa.retention@mycompany.com",
+    "subject": "RE: Very frustrated - considering switching providers",
+    "body": "Robert,\n\nThank you for your honest and detailed feedback. I am so sorry to hear that your experience has fallen short of expectations, especially given your long tenure and advocacy.\n\nI'm Lisa Chen, and I lead our Customer Retention team. I'm personally taking over your account effective immediately.\n\nHere is what I've already done:\n- Assigned you a dedicated Account Manager (David Park, copied here)\n- Upgraded your support tier to Priority with guaranteed 4-hour SLA\n- Initiated a 25% service credit for the past 6 months of disruption\n- Added your feature requests to our Q1 2026 committed roadmap\n- Scheduled a call with our VP of Product to discuss your needs directly\n\nWe value customers like GreenEnergy immensely and I want to earn back your trust. I'll be reaching out shortly to schedule a call, but please feel free to reply or call me directly at 555-0312.\n\nWe will make this right.\n\nWarmly,\nLisa Chen\nCustomer Retention Lead",
+    "timestamp": "2025-11-22T17:30:00Z"
+  },
+  {
+    "message_id": "msg-025",
+    "thread_id": "thread-vip-upgrade",
+    "sender": "james.whitfield@luxuryventures.com",
+    "subject": "Account upgrade request - Enterprise Premium",
+    "body": "Hi there,\n\nI'm the CIO of Luxury Ventures Group. We currently have the Enterprise plan but we are outgrowing it rapidly. We need:\n- Unlimited API rate limits (currently hitting 10k/hour cap)\n- Dedicated infrastructure (we have compliance requirements)\n- White-label option for our sub-brands\n- Custom SLA with 99.99% uptime guarantee\n- Priority 24/7 phone support with 15-minute response\n\nI understand this is your \"Enterprise Premium\" tier. We are prepared to sign a 3-year commitment if the pricing is reasonable.\n\nCan your sales team prepare a proposal? Please include:\n- Pricing breakdown\n- Implementation timeline\n- Infrastructure details (region, compliance certs)\n- References from similar-sized deployments\n\nWe are evaluating solutions this quarter, so timing is important.\n\nBest,\nJames Whitfield\nCIO, Luxury Ventures Group\njames.whitfield@luxuryventures.com",
+    "timestamp": "2025-11-23T10:30:00Z"
+  },
+  {
+    "message_id": "msg-026",
+    "thread_id": "thread-sales-inquiry",
+    "sender": "priya.sharma@edutechglobal.com",
+    "subject": "Sales inquiry - pricing for 5000+ users",
+    "body": "Hello sales team,\n\nI'm evaluating your platform for our organization, EduTech Global. We are an online learning provider with 5000+ employees across 12 countries.\n\nWe need:\n- SSO/SAML integration (we use Okta)\n- Role-based access control with custom roles\n- Multi-language support (English, Spanish, French, Hindi, Mandarin)\n- API access for custom integrations with our LMS\n- Compliance with FERPA and COPPA\n\nCan you provide pricing for 5000 users on your Business plan? Also, do you offer education/non-profit discounts?\n\nWe'd like a demo first, preferably this week if possible.\n\nThank you,\nPriya Sharma\nDirector of Technology, EduTech Global",
+    "timestamp": "2025-11-24T08:00:00Z"
+  },
+  {
+    "message_id": "msg-027",
+    "thread_id": "thread-mixed-sentiment-1",
+    "sender": "tom.nguyen@cloudhost.co",
+    "subject": "Mixed feelings about recent update",
+    "body": "Hi team,\n\nI want to start by saying the new search functionality is incredible. The faceted search with filters has saved my team hours of work every week. Thank you for that.\n\nHowever, the new UI layout has been very disruptive. The navigation menu was moved from the left sidebar to the top bar, and my entire team is struggling to find things. We've had at least a dozen support tickets just from people unable to locate basic features.\n\nCould you please consider making the navigation layout configurable? A simple toggle between \"Classic\" and \"New\" layouts would solve this for us.\n\nAlso, I noticed the export-to-PDF feature is now missing from the reports module. Was this intentional?\n\nOverall I'm happy with the direction, but please don't force UI changes without an opt-out period.\n\nThanks,\nTom Nguyen\nDevOps Lead, CloudHost Co",
+    "timestamp": "2025-11-25T10:00:00Z"
+  },
+  {
+    "message_id": "msg-028",
+    "thread_id": "thread-mixed-sentiment-2",
+    "sender": "sophie.bernard@modeco.fr",
+    "subject": "Great support, terrible onboarding experience",
+    "body": "Bonjour,\n\nI wanted to share contrasting experiences with your team.\n\nOn the positive side: your support team, especially Marie from the French-speaking team, was absolutely wonderful. She helped me resolve a complex integration issue within hours and was very patient with our team's technical questions.\n\nOn the negative side: the onboarding experience was awful. The documentation is scattered across three different knowledge bases, the getting-started guide references features that don't exist yet, and the sample data provided doesn't match our industry at all. We wasted nearly two weeks just figuring out basic setup.\n\nI would suggest:\n1. Consolidate all documentation into one place\n2. Create industry-specific onboarding paths\n3. Update screenshots to match the current UI\n4. Add a sandbox environment with realistic sample data\n\nMerci,\nSophie Bernard\nIT Manager, Modeco SARL",
+    "timestamp": "2025-11-25T14:20:00Z"
+  },
+  {
+    "message_id": "msg-029",
+    "thread_id": "thread-malformed",
+    "sender": "noreply@unknown-sender.com",
+    "subject": "   ",
+    "body": "   \n\n  \n    \n\n",
+    "timestamp": "2025-11-26T00:00:00Z"
+  },
+  {
+    "message_id": "msg-030",
+    "thread_id": "thread-long-body",
+    "sender": "daniel.garcia@megacorp.com",
+    "subject": "Detailed audit report and analysis",
+    "body": "Dear Support Team,\n\nI am writing to provide a comprehensive analysis of our recent audit findings. This email contains detailed information about various aspects of our system usage and performance metrics that I have been tracking over the past several months.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\n\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.\n\nUt enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?\n\nAt vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.\n\nFurther analysis reveals that the system performance has been generally acceptable, though there are some areas of concern that require attention. The database query optimization has improved response times by approximately 23% since the last update, but we continue to see latency issues during peak usage hours between 2 PM and 4 PM EST. The caching layer appears to be working well for most frequently accessed data, though cache invalidation patterns could be improved for the real-time analytics dashboard.\n\nRegarding the API endpoints, we have observed that the batch processing endpoints occasionally timeout when handling more than 1000 records at once. The documentation suggests a limit of 5000 records, so this discrepancy needs to be addressed. Our team has implemented workarounds by breaking large batches into smaller chunks, but this adds complexity to our integration code.\n\nThe security audit findings indicate that all current encryption standards meet industry requirements. TLS 1.3 is properly enforced, and all data at rest uses AES-256 encryption. We did note that some API keys in the staging environment have not been rotated in over 180 days, which is outside our security policy. Please ensure that key rotation is enforced across all environments.\n\nIn terms of user adoption metrics, we have seen a steady increase of 15% month-over-month since the new dashboard was released. User satisfaction scores have improved from 3.2 to 4.1 out of 5. The most appreciated features include the new reporting module, the improved search functionality, and the mobile responsiveness. Areas for improvement based on user feedback include the complexity of the permission system and the lack of bulk operations for certain administrative tasks.\n\nLooking ahead to the next quarter, we anticipate a significant increase in usage as we onboard three new departments. This will require scaling our infrastructure to handle approximately 40% more traffic. We should begin planning capacity upgrades now to avoid performance degradation during the onboarding period.\n\nPlease let me know if you need any additional information or clarification on any of the points raised in this analysis. I am available for a call to discuss these findings in more detail if that would be helpful.\n\nBest regards,\nDaniel Garcia\nSenior Systems Analyst, MegaCorp International",
+    "timestamp": "2025-11-26T08:30:00Z"
+  },
+  {
+    "message_id": "msg-031",
+    "thread_id": "thread-long-body",
+    "sender": "support@mycompany.com",
+    "subject": "RE: Detailed audit report and analysis",
+    "body": "Daniel,\n\nThank you for the comprehensive report. We appreciate the thorough analysis.\n\nI've forwarded this to our product and engineering teams for review. We'll address the specific points raised, particularly:\n- The batch processing timeout issue (known bug, fix scheduled for next sprint)\n- Staging API key rotation (will enforce immediately)\n- Capacity planning for Q1 onboarding\n\nWe'll follow up with a detailed response within the week.\n\nBest,\nSupport Team",
+    "timestamp": "2025-11-26T10:00:00Z"
+  },
+  {
+    "message_id": "msg-032",
+    "thread_id": "thread-general-question",
+    "sender": "nina.petrovic@startup.rs",
+    "subject": "Question about webhook retry policy",
+    "body": "Hi,\n\nQuick question - what is your webhook delivery retry policy? I couldn't find this documented anywhere.\n\nSpecifically:\n- How many times will you retry a failed delivery?\n- What is the backoff interval between retries?\n- Is there a dead-letter queue or a way to retrieve failed events?\n- Are delivery attempts logged somewhere we can access?\n\nThanks,\nNina Petrovic\nBackend Engineer, StartupRS",
+    "timestamp": "2025-11-27T09:15:00Z"
+  },
+  {
+    "message_id": "msg-033",
+    "thread_id": "thread-onboarding",
+    "sender": "marco.rossi@novaconsulting.it",
+    "subject": "New account - onboarding help",
+    "body": "Ciao,\n\nWe just signed up for the Professional plan (account ID: NOVA-IT-2025). We are a consulting firm based in Milan with 25 employees.\n\nCould someone help us with the initial setup? We need:\n- Configure SSO with Azure AD\n- Set up our team structure (3 departments, 5 teams)\n- Import our existing client data (we have CSV exports)\n- Understand the reporting features\n\nIs there a dedicated onboarding specialist who can walk us through this?\n\nGrazie,\nMarco Rossi\nManaging Partner, Nova Consulting",
+    "timestamp": "2025-11-27T14:00:00Z"
+  },
+  {
+    "message_id": "msg-034",
+    "thread_id": "thread-partner-request",
+    "sender": "helena.varga@datapartners.hu",
+    "subject": "Partnership opportunity - reseller in Central Europe",
+    "body": "Dear Partnerships Team,\n\nI represent DataPartners Kft., a Hungarian IT consulting company specializing in enterprise software solutions. We have a strong client base across Central Europe (Hungary, Poland, Czech Republic, Slovakia, Austria).\n\nWe are interested in becoming an authorized reseller of your platform. Our clients are predominantly in the finance and manufacturing sectors, which aligns well with your target market.\n\nCould you share:\n1. Partner program requirements and tiers\n2. Margins and commission structure\n3. Training and certification process\n4. Marketing support details\n5. Any exclusive territorial rights available\n\nWe have the capacity to onboard 20+ enterprise clients in the first year.\n\nLooking forward to discussing this opportunity.\n\nBest regards,\nHelena Varga\nCEO, DataPartners Kft.\nhelena.varga@datapartners.hu",
+    "timestamp": "2025-11-28T11:00:00Z"
+  },
+  {
+    "message_id": "msg-035",
+    "thread_id": "thread-feedback-positive",
+    "sender": "liam.oconnor@irishbrewery.ie",
+    "subject": "Absolutely love the new inventory module!",
+    "body": "Hey team,\n\nJust wanted to say how much we love the new inventory management module. The real-time stock tracking and automated reorder alerts have been game-changers for our brewery operations.\n\nWe used to spend about 10 hours a week manually tracking ingredient levels. Now it's all automated and we haven't had a single stockout since deployment.\n\nYour engineering team did an exceptional job with this release. Please pass along our thanks.\n\nSláinte!\nLiam O'Connor\nOperations Manager, Irish Brewery Co.",
+    "timestamp": "2025-11-28T15:45:00Z"
+  },
+  {
+    "message_id": "msg-036",
+    "thread_id": "thread-technical-support",
+    "sender": "yuki.tanaka@tokyotech.jp",
+    "subject": "API rate limit issue - 429 errors on legitimate traffic",
+    "body": "Hi support,\n\nWe are receiving HTTP 429 (Too Many Requests) errors on our API calls even though we are well within the documented rate limits.\n\nAccount: TokyoTech Enterprise\nAPI Key: tok-XXXX-8421 (can provide full key in a secure channel)\n\nWe are sending at most 50 requests per minute, but your documented limit is 1000 requests per minute. We are getting 429 errors intermittently, roughly 15-20% of our requests are being rejected.\n\nThis is impacting our production system. Can you investigate?\n\nThanks,\nYuki Tanaka\nLead Developer, TokyoTech Inc.",
+    "timestamp": "2025-11-29T07:00:00Z"
+  },
+  {
+    "message_id": "msg-037",
+    "thread_id": "thread-technical-support",
+    "sender": "api.ops@mycompany.com",
+    "subject": "RE: API rate limit issue - 429 errors on legitimate traffic",
+    "body": "Yuki,\n\nI've looked into your account and found the issue. Your API key was accidentally associated with a legacy rate limit profile that had a 60 req/min cap instead of the 1000 req/min Enterprise cap. This was a configuration error during our recent API gateway migration.\n\nI've corrected the rate limit profile and confirmed you are now on the correct Enterprise tier (1000 req/min). I also see that 847 requests were erroneously rejected over the past 48 hours. I've reset your rate limit counters as a goodwill measure.\n\nPlease confirm you're no longer seeing 429 errors.\n\nApologies for the inconvenience.\n\nRaj Patel\nAPI Operations",
+    "timestamp": "2025-11-29T08:00:00Z"
+  },
+  {
+    "message_id": "msg-038",
+    "thread_id": "thread-account-closure",
+    "sender": "fatima.al-sayed@consultancy.ae",
+    "subject": "Request to close account",
+    "body": "Dear Billing Team,\n\nPlease close our account effective immediately.\n\nAccount: ConsultancyAE Professional Plan\nAccount email: fatima.al-sayed@consultancy.ae\nReason: We are migrating to an in-house solution\n\nPlease confirm:\n1. All data will be permanently deleted within 30 days\n2. Final invoice will be issued for the current billing period\n3. No further charges will be applied\n4. Our integration API keys are revoked\n\nI have already exported all necessary data from the platform.\n\nThank you,\nFatima Al-Sayed\nManaging Director, ConsultancyAE",
+    "timestamp": "2025-11-30T13:00:00Z"
+  },
+  {
+    "message_id": "msg-039",
+    "thread_id": "thread-contract-renewal",
+    "sender": "andrew.martin@northerndefense.gov.uk",
+    "subject": "Contract renewal negotiation - Q1 2026",
+    "body": "Dear Account Team,\n\nOur enterprise contract is up for renewal on January 31, 2026. We are starting the procurement process now.\n\nWe have been generally satisfied with the platform, but we have some requirements for renewal:\n\n1. Pricing reduction: We currently pay $120k/year. We need to bring this to $95k/year to align with our new budget constraints.\n2. Enhanced security: We need SOC 2 Type II certification (we can accept Type I with a roadmap to Type II).\n3. On-premise deployment option: We have classified workloads that cannot go to the cloud.\n4. EU data residency: Our data must be hosted in the UK or EU only.\n\nIf these can be accommodated, we are prepared to sign a 2-year renewal.\n\nPlease send the proposal to our procurement team at procurement@northerndefense.gov.uk.\n\nRegards,\nAndrew Martin\nIT Director, Northern Defense",
+    "timestamp": "2025-12-01T09:00:00Z"
+  },
+  {
+    "message_id": "msg-040",
+    "thread_id": "thread-contract-renewal",
+    "sender": "sales@mycompany.com",
+    "subject": "RE: Contract renewal negotiation - Q1 2026",
+    "body": "Andrew,\n\nThank you for starting the renewal conversation early. We value Northern Defense as a customer and want to make this work.\n\nHere is our initial proposal:\n1. Pricing: We can offer $105k/year on a 2-year commitment (a 12.5% discount from current)\n2. SOC 2: We will have Type II certification completed by March 2026; we can share the Type I report now\n3. On-premise: Our Enterprise Private Cloud option supports this. Deployment typically takes 4-6 weeks.\n4. EU data residency: We have data centers in Frankfurt and London. No issues there.\n\nI'll send the formal proposal to your procurement team today. Happy to schedule a call to discuss further.\n\nBest,\nJonathan Myers\nEnterprise Sales Director",
+    "timestamp": "2025-12-01T10:30:00Z"
+  },
+  {
+    "message_id": "msg-041",
+    "thread_id": "thread-escalation",
+    "sender": "sandra.lee@hospitalityhub.com",
+    "subject": "ESCALATION - Ticket TKT-3125 unresolved for 2 weeks",
+    "body": "This is an escalation.\n\nTicket TKT-3125 was opened on November 18th regarding a critical issue where our property management integration fails to sync reservations. This is causing double-bookings at our hotels.\n\nDespite multiple follow-ups (emails on Nov 20, Nov 22, Nov 25, Nov 28) the ticket has not been resolved. The last update from your team was on Nov 23 saying \"we are investigating.\"\n\nThis is completely unacceptable. We are losing revenue every day due to this bug. I need:\n- An immediate fix or workaround\n- A direct contact who owns this issue\n- Compensation for the revenue loss\n\nI am copying my legal team on this email.\n\nSandra Lee\nCTO, HospitalityHub Inc.",
+    "timestamp": "2025-12-02T08:00:00Z"
+  },
+  {
+    "message_id": "msg-042",
+    "thread_id": "thread-escalation",
+    "sender": "vice.president@mycompany.com",
+    "subject": "RE: ESCALATION - Ticket TKT-3125 unresolved for 2 weeks",
+    "body": "Sandra,\n\nThis is Sarah Vellani, VP of Customer Success. I want to personally apologize for the unacceptable delay on TKT-3125.\n\nI have reviewed the ticket history and I am frankly disappointed in our team's response time. I am taking direct ownership.\n\nHere's what's happening now:\n- Our senior engineering team has identified the root cause (a schema mismatch in the integration API)\n- A fix is being deployed in a hotfix tonight at 11 PM EST\n- I am expediting all necessary approvals\n- We are preparing a compensation package for the revenue impact\n\nI will personally call you within the hour to discuss. My direct line is 555-0400.\n\nAgain, my deepest apologies. We will fix this and ensure it never happens again.\n\nSarah Vellani\nVP of Customer Success",
+    "timestamp": "2025-12-02T08:30:00Z"
+  },
+  {
+    "message_id": "msg-043",
+    "thread_id": "thread-praise",
+    "sender": "emma.jones@brightfuturesacademy.edu",
+    "subject": "Thank you - exceptional support experience",
+    "body": "Hi,\n\nI just wanted to say thank you. Our school has been using your platform for 3 years and I have never experienced such excellent customer support as I did today.\n\nYour agent, Maria, helped me troubleshoot a complex integration with our student information system. She was patient, knowledgeable, and stayed on the call for 2 hours until everything was working perfectly.\n\nShe is a credit to your company. Please make sure she is recognized for her outstanding work.\n\nThank you again!\nEmma Jones\nIT Coordinator, Bright Futures Academy",
+    "timestamp": "2025-12-03T11:15:00Z"
+  },
+  {
+    "message_id": "msg-044",
+    "thread_id": "thread-vendor-inquiry",
+    "sender": "catherine.owino@afritech.ke",
+    "subject": "Vendor pre-qualification questionnaire",
+    "body": "Dear Vendor Management,\n\nOur procurement team requires all software vendors to complete a pre-qualification questionnaire before we can proceed with our evaluation.\n\nPlease complete the attached form and return it within 10 business days. Key areas covered:\n- Company financial stability (audited statements required)\n- Information security practices (ISO 27001, SOC 2)\n- Data processing agreements and DPA\n- Business continuity and disaster recovery plans\n- Sub-processor list\n- Insurance certificates\n\nOnce approved, we will proceed with the technical evaluation and proof of concept.\n\nRegards,\nCatherine Owino\nProcurement Lead, AfriTech Solutions\nNairobi, Kenya",
+    "timestamp": "2025-12-04T07:00:00Z"
+  },
+  {
+    "message_id": "msg-045",
+    "thread_id": "thread-welcome",
+    "sender": "welcome@mycompany.com",
+    "subject": "Welcome to the platform! Getting started guide",
+    "body": "Hi there,\n\nWelcome to the platform! We're thrilled to have you on board.\n\nHere are some resources to help you get started:\n\n1. Quick Start Guide: https://docs.mycompany.com/quickstart\n2. Video Tutorials: https://academy.mycompany.com\n3. Community Forum: https://community.mycompany.com\n4. API Documentation: https://docs.mycompany.com/api\n\nNext steps:\n- Complete your profile and invite your team members\n- Set up your first project\n- Configure your integrations\n- Schedule an onboarding call with our customer success team\n\nIf you need any help, our support team is available 24/7 via chat or email.\n\nBest,\nThe Onboarding Team",
+    "timestamp": "2025-12-04T12:00:00Z"
+  },
+  {
+    "message_id": "msg-046",
+    "thread_id": "thread-password-reset",
+    "sender": "security-noreply@mycompany.com",
+    "subject": "Password reset request",
+    "body": "We received a request to reset the password for your account.\n\nIf you requested this, click the link below to reset your password:\nhttps://app.mycompany.com/reset-password?token=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6\n\nThis link expires in 1 hour.\n\nIf you did NOT request a password reset, please ignore this email and ensure your account security by reviewing your recent login activity.\n\n- Security Team",
+    "timestamp": "2025-12-05T02:30:00Z"
+  },
+  {
+    "message_id": "msg-047",
+    "thread_id": "thread-data-request",
+    "sender": "lucas.m@civicrights.org",
+    "subject": "Freedom of Information / Data Subject Access Request",
+    "body": "Dear Privacy Team,\n\nThis is a formal Data Subject Access Request under applicable privacy law.\n\nI request copies of all personal data you hold on me, including but not limited to:\n- Account and profile information\n- Communication history with support\n- Usage logs and analytics data\n- Any third-party data sharing records\n- Automated decision-making records\n\nI also request:\n- The lawful basis for processing my data\n- The retention period for each category of data\n- A list of all third parties my data has been shared with\n\nPlease provide the above in an accessible format. I am willing to provide identification if needed.\n\nYou have 30 days to respond as per regulatory requirements.\n\nLucas M.\nPrivacy Advocate, Civic Rights Organization",
+    "timestamp": "2025-12-05T10:00:00Z"
+  },
+  {
+    "message_id": "msg-048",
+    "thread_id": "thread-follow-up",
+    "sender": "david.kim@buildcorp.com",
+    "subject": "Follow-up on demo request",
+    "body": "Hi,\n\nI requested a demo through your website three days ago but haven't heard back. Just wanted to follow up.\n\nWe are a construction management company with 200+ employees and are looking for a project management solution. Your platform seems like a great fit based on what I've seen online.\n\nCan someone from your sales team reach out to schedule a demo?\n\nBest,\nDavid Kim\nVP of Operations, BuildCorp Construction",
+    "timestamp": "2025-12-06T09:00:00Z"
+  },
+  {
+    "message_id": "msg-049",
+    "thread_id": "thread-integration-issue",
+    "sender": "olga.ivanova@techmoscow.ru",
+    "subject": "Integration with Salesforce not working after update",
+    "body": "Hello,\n\nAfter your latest platform update (v4.8.0, deployed December 4th), our Salesforce integration has stopped working.\n\nSymptoms:\n- Lead data is not syncing from Salesforce to your platform\n- Error message: \"OAUTH_TOKEN_EXPIRED - Please re-authenticate\"\n- Re-authenticating via OAuth works temporarily (1-2 hours), then fails again\n- This was working perfectly before the update\n\nWe have 15 sales reps relying on this integration daily. Please investigate urgently.\n\nAccount: TechMoscow Enterprise\nIntegration ID: INT-SF-2025-4421\n\nOlga Ivanova\nSystems Administrator, TechMoscow LLC",
+    "timestamp": "2025-12-06T14:00:00Z"
+  },
+  {
+    "message_id": "msg-050",
+    "thread_id": "thread-integration-issue",
+    "sender": "integrations@mycompany.com",
+    "subject": "RE: Integration with Salesforce not working after update",
+    "body": "Olga,\n\nThank you for the detailed report. We've identified the issue: the v4.8.0 update included a change to our OAuth token refresh handling that inadvertently shortened the refresh window for certain Salesforce configurations.\n\nA hotfix (v4.8.1) has been deployed as of 15:30 UTC. The fix:\n- Restores the previous token refresh behavior\n- Automatically refreshes expired tokens for active integrations\n- You should NOT need to re-authenticate manually\n\nPlease verify that your Salesforce integration is working. If you still see issues, please reply here and I'll escalate immediately.\n\nSorry for the disruption.\n\nAlex Rivera\nIntegrations Engineering",
+    "timestamp": "2025-12-06T15:45:00Z"
+  },
+  {
+    "message_id": "msg-051",
+    "thread_id": "thread-documentation",
+    "sender": "hans.schmidt@doku-center.de",
+    "subject": "Documentation error in API reference",
+    "body": "Hallo,\n\nI found an error in your API documentation that is causing integration issues.\n\nSection: Create Webhook (POST /api/v2/webhooks)\nURL: https://docs.mycompany.com/api/v2/webhooks#create\n\nError: The documentation states the request body requires a field \"event_types\" as an array of strings. However, when sending the request with \"event_types\", the API returns a 400 error saying \"eventTypes\" is expected (camelCase).\n\nYour docs show snake_case but your API expects camelCase. This is inconsistent and confused our development team for several hours.\n\nPlease update the documentation to match the actual API behavior.\n\nDanke,\nHans Schmidt\nAPI Integration Lead, Doku-Center GmbH",
+    "timestamp": "2025-12-07T10:30:00Z"
+  },
+  {
+    "message_id": "msg-052",
+    "thread_id": "thread-training",
+    "sender": "amina.diallo@westafrica.org",
+    "subject": "Training request for new team members",
+    "body": "Hello,\n\nWe recently hired 8 new team members who need to be trained on your platform. We are based in Dakar, Senegal (UTC+0).\n\nCould you arrange:\n- 3 training sessions (2 hours each) over the course of a week\n- Focus on: basic navigation, reporting, and admin functions\n- Preferably conducted in French (or English with French materials)\n- Sessions recorded for future reference\n\nOur team is available between 9 AM and 4 PM UTC. We'd like to schedule this for the week of December 15th.\n\nPlease let me know if this is possible and what the cost would be.\n\nMerci,\nAmina Diallo\nOperations Director, WestAfrica NGO",
+    "timestamp": "2025-12-08T08:00:00Z"
+  },
+  {
+    "message_id": "msg-053",
+    "thread_id": "thread-holiday",
+    "sender": "nobody@spammyads.com",
+    "subject": "🎄 SPECIAL HOLIDAY PROMOTION 🎄 - 90% OFF!!!",
+    "body": "🎅🎄🎁 HO HO HO MERRY CHRISTMAS!!! 🎁🎄🎅\n\nDear Valued Customer,\n\nThis holiday season, we are offering an INCREDIBLE 90% DISCOUNT on all our premium services!\n\n✨ SEO Optimization Package - Normally $2999, NOW ONLY $299!\n✨ Social Media Marketing Bundle - Normally $4999, NOW ONLY $499!\n✨ 24/7 Website Maintenance - Normally $1999, NOW ONLY $199!\n\n🚀 ACT NOW! This offer expires in 24 HOURS! 🚀\n\nClick here to claim your discount: http://bit.ly/scam-link-8842\n\nDon't miss out on this ONCE IN A LIFETIME opportunity!\n\n💰💰💰💰💰💰💰💰💰💰💰💰💰\n\nTo unsubscribe, reply with \"STOP\" (but why would you??)\n\n- The Marketing Team at SuperDeals4U",
+    "timestamp": "2025-12-09T06:00:00Z"
+  },
+  {
+    "message_id": "msg-054",
+    "thread_id": "thread-performance-concern",
+    "sender": "wei.chen@shanghaitech.cn",
+    "subject": "Performance degradation on dashboard loading",
+    "body": "Hi team,\n\nWe've noticed significant performance degradation on the main dashboard over the past week.\n\nMetrics (from our monitoring):\n- Dashboard load time: Increased from 2.3s to 18.7s (average)\n- Time to Interactive: Increased from 3.1s to 22.4s\n- API response time for dashboard endpoints: Increased from 800ms to 7.2s\n\nThis is affecting our morning standup meetings where the entire team reviews the dashboard together. We often have to wait 20-30 seconds for it to load.\n\nOur account: ShanghaiTech Enterprise\nRegion: APAC (Singapore data center)\nNumber of active users: ~150\n\nIs this a known issue? Is there anything we can do on our end to improve performance?\n\n谢谢,\nWei Chen\nInfrastructure Lead, ShanghaiTech Inc.",
+    "timestamp": "2025-12-10T03:00:00Z"
+  },
+  {
+    "message_id": "msg-055",
+    "thread_id": "thread-performance-concern",
+    "sender": "platform.ops@mycompany.com",
+    "subject": "RE: Performance degradation on dashboard loading",
+    "body": "Wei,\n\nThank you for the detailed metrics. We've confirmed this is a known issue affecting some Enterprise accounts in our APAC region.\n\nRoot cause: A recent database indexing change in our Singapore cluster caused query plans for dashboard aggregation queries to become suboptimal.\n\nWe are deploying a fix today that includes:\n- Restoring optimal index usage for dashboard queries\n- Adding query result caching (60-second TTL)\n- Increasing APAC read replica capacity by 2x\n\nETA for resolution: 2 hours from now.\n\nI'll monitor the deployment personally and confirm once the fix is live.\n\nApologies for the impact on your morning standups.\n\nGrace Kim\nPlatform Operations Lead",
+    "timestamp": "2025-12-10T03:45:00Z"
+  },
+  {
+    "message_id": "msg-056",
+    "thread_id": "thread-survey",
+    "sender": "feedback@surveymonkey.com",
+    "subject": "How did we do? Your feedback matters!",
+    "body": "Hi Customer,\n\nThank you for using our platform! We'd love to hear about your experience.\n\nPlease take 2 minutes to complete our customer satisfaction survey:\nhttps://survey.mycompany.com/feedback-2025-q4\n\nYour responses will help us improve our product and service. All responses are anonymous.\n\nAs a thank you, participants will be entered into a drawing for a $100 Amazon gift card (one winner per month).\n\nBest,\nCustomer Experience Team\n\nP.S. If you've already completed the survey, thank you! Please ignore this message.",
+    "timestamp": "2025-12-11T10:00:00Z"
+  },
+  {
+    "message_id": "msg-057",
+    "thread_id": "thread-referral",
+    "sender": "mike.thompson@legalhelp.com",
+    "subject": "Referral: My business partner is interested",
+    "body": "Hi,\n\nI've been using your platform for about 6 months now and I'm really happy with it. My business partner at another firm, Sarah Mitchell at Mitchell & Associates Law, is looking for a similar solution.\n\nShe's interested in a demo. Can someone from your team reach out to her?\n\nHer details:\n- Name: Sarah Mitchell\n- Company: Mitchell & Associates Law\n- Email: sarah.m@mitchell-law.com\n- Phone: 555-0912\n- Company size: ~30 people\n\nLet her know I referred her!\n\nThanks,\nMike Thompson\nPartner, LegalHelp LLP",
+    "timestamp": "2025-12-11T15:30:00Z"
+  },
+  {
+    "message_id": "msg-058",
+    "thread_id": "thread-trial-extension",
+    "sender": "elena.popescu@inovate.ro",
+    "subject": "Trial extension request",
+    "body": "Hello,\n\nWe are currently on a 14-day trial (account: InovateRO) and our trial expires in 3 days. We've been evaluating the platform thoroughly but we need more time to complete our assessment.\n\nOur evaluation is not yet complete because:\n- Our IT security team's review was delayed by a week\n- We have not been able to test the API integration thoroughly\n- Two key stakeholders were on leave\n\nCould you extend our trial by 14 days? We are seriously considering purchasing the Business plan.\n\nThank you,\nElena Popescu\nCTO, Inovate SRL",
+    "timestamp": "2025-12-12T12:00:00Z"
+  },
+  {
+    "message_id": "msg-059",
+    "thread_id": "thread-compliance-audit",
+    "sender": "audit@regulatorywatch.org",
+    "subject": "Notice of Compliance Audit - Regulatory Review Q1 2026",
+    "body": "NOTICE OF COMPLIANCE AUDIT\n\nDear Data Protection Officer,\n\nPursuant to our regulatory authority under the Digital Services Act, we hereby notify you of a scheduled compliance audit.\n\nAudit Scope:\n- Data processing activities involving EU/EEA residents\n- Consent management mechanisms\n- Data retention and deletion procedures\n- Third-party data sharing agreements\n- Data breach notification procedures\n- Algorithmic transparency and fairness\n\nAudit Period: January 15 - February 15, 2026\n\nYou are required to:\n1. Designate a primary point of contact for the audit\n2. Provide access to all relevant documentation within 14 days\n3. Make appropriate personnel available for interviews\n4. Preserve all relevant records from the audit period\n\nFailure to cooperate may result in enforcement action including fines under applicable regulations.\n\nPlease acknowledge receipt within 5 business days.\n\nRegulatory Compliance Division\nRegulatory Watch Organization\naudit@regulatorywatch.org",
+    "timestamp": "2025-12-13T08:00:00Z"
+  },
+  {
+    "message_id": "msg-060",
+    "thread_id": "thread-newsletter-complaint",
+    "sender": "angry.user@example.com",
+    "subject": "Unsubscribe me NOW",
+    "body": "I have asked to be unsubscribed from your newsletter 5 times. STOP emailing me.\n\nThis is a violation of CAN-SPAM Act. I will report you to the FTC if I receive one more email from you.\n\nMy email: angry.user@example.com\n\nREMOVE ME NOW.",
+    "timestamp": "2025-12-13T17:00:00Z"
+  }
+]
